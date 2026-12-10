@@ -8,8 +8,8 @@ Each folder is the complete code as it stands at the end of one episode, so you 
 
 | Folder | Video | What it adds |
 | --- | --- | --- |
-| [episode-02-agent-loop](episode-02-agent-loop) | Write the Agent Loop, Line by Line | Tool requests, the parser, the tool registry and the reason, act, observe loop |
+| [episode-02-agent-loop](episode-02-agent-loop) | [Write the Agent Loop, Line by Line](https://youtu.be/ITcjMpLf15k) | Tool requests, the parser, the tool registry and the reason, act, observe loop |
 
-Episode 1, "Agent Harness Explained by Building One", is an overview and has no code of its own.
+Episode 1, [Agent Harness Explained by Building One](https://www.youtube.com/watch?v=jQfjytDSySY), is an overview and has no code of its own.
 
 The code follows the book *Building an AI Agent from Scratch* by Wesam Khallaf. Each folder matches the book chapter given in its README.

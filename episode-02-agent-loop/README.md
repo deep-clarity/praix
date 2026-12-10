@@ -1,5 +1,7 @@
 # Episode 2: Write the Agent Loop, Line by Line
 
+Video: [Write the Agent Loop, Line by Line](https://youtu.be/ITcjMpLf15k)
+
 This is Praix as it is at the end of the video, which is the code from chapters 1 to 7 of the book. The agent can call three tools (`calculator`, `current_time` and `word_count`) and run the reason, act, observe loop until it has an answer.
 
 ## What you need
