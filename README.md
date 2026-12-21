@@ -9,6 +9,8 @@ Each folder is the complete code as it stands at the end of one episode, so you 
 | Folder | Video | What it adds |
 | --- | --- | --- |
 | [episode-02-agent-loop](episode-02-agent-loop) | [Write the Agent Loop, Line by Line](https://youtu.be/ITcjMpLf15k) | Tool requests, the parser, the tool registry and the reason, act, observe loop |
+| [episode-03-real-tools](episode-03-real-tools) | Give Your AI Agent Real Tools | File tools with a folder fence, and a web tool that reads public pages only (book chapters 8 to 11) |
+| [episode-04-agents-stuck](episode-04-agents-stuck) | Why AI Agents Get Stuck | One run controller: limits, a "nothing new" check, the last step, and how a run ended (book chapters 12 to 17) |
 
 Episode 1, [Agent Harness Explained by Building One](https://www.youtube.com/watch?v=jQfjytDSySY), is an overview and has no code of its own.
 
